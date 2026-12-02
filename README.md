@@ -4,6 +4,7 @@
 
 ### [ai-agents-costs wiki](https://github.com/tanyashipunova/ai-agents-costs/wiki)
 
+- [rus] [Дневник исследователя](https://github.com/tanyashipunova/ai-agents-costs/wiki/Research-Notes)
 - [rus] Big O One. Размышление о задачах на время
 - [rus] ML-соревнование "Ранжирование рекомендаций". Заметки
 - [rus] ML Contests. Размышление о ML-соревнованиях
