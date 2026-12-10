@@ -5,6 +5,7 @@
 ### [ai-agents-costs wiki](https://github.com/tanyashipunova/ai-agents-costs/wiki)
 
 - [rus] [Дневник исследователя](https://github.com/tanyashipunova/ai-agents-costs/wiki/Research-Notes)
+- [rus] [AI-ассистенты](https://github.com/tanyashipunova/ai-agents-costs/wiki/AI-Agents)
 - [rus] Big O One. Размышление о задачах на время
 - [rus] ML-соревнование "Ранжирование рекомендаций". Заметки
 - [rus] ML Contests. Размышление о ML-соревнованиях
@@ -69,6 +70,7 @@ Passionate AI Engineer with a proven track record of designing, building, and de
 * Participated in hackatons:
     - ML contest in Banking Fraud Detection where focused on handling large-scale datasets and optimizing model performance using the PR-AUC metric
     - Hackaton where from scratch developed a working AI prototype named "BPMN Diagram Architect"
+    - ML contest in Recommendations Ranking where applied blending strategy to improve score
 
 ------------------------------
 ## Education & Training
